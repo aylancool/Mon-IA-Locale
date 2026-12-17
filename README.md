@@ -80,6 +80,6 @@ Les paramètres sont regroupés en haut de `chatbot_web.py` : modèle utilisé, 
 Développé par Meriem Bouzouaid, Rafaël Fèvres, Altiné Gueye et Aylan Hadjam, étudiants en L3 Design à l'université Bordeaux Montaigne, dans le cadre d'un workshop d'expérimentation des outils IA.
 
 ## Licences
-
+code sous licence MIT
 - **Documentation** : les documents sur lesquels s'appuie l'assistant (textes et archives ZIM) sont placés sous licence **Creative Commons**. Si vous réutilisez ou redistribuez ces contenus, respectez les conditions de la variante qui s'applique à chacun (attribution, partage dans les mêmes conditions, usage non commercial, etc.), indiquée par leur source.
 - **Composants tiers** : les polices Poppins et Inter sont sous licence SIL OFL ; les modèles `llama3.1` et `nomic-embed-text` ont leurs propres licences (Llama 3.1 : licence Meta). Gradio, Ollama, libzim et numpy conservent leurs licences respectives.
