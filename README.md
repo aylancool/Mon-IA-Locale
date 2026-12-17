@@ -77,7 +77,7 @@ Les paramètres sont regroupés en haut de `chatbot_web.py` : modèle utilisé, 
 
 ## Crédits
 
-Développé par Rafaël Fèvres, Altiné Gueye et Aylan Hadjam, étudiants en L3 Design à l'université Bordeaux Montaigne, dans le cadre d'un workshop d'expérimentation des outils IA.
+Développé par Meriem Bouzouaid, Rafaël Fèvres, Altiné Gueye et Aylan Hadjam, étudiants en L3 Design à l'université Bordeaux Montaigne, dans le cadre d'un workshop d'expérimentation des outils IA.
 
 ## Licences
 
