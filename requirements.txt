@@ -1,0 +1,4 @@
+gradio>=4.44,<6
+ollama>=0.4
+numpy>=1.26
+libzim>=3.4
