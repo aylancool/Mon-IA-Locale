@@ -1140,10 +1140,11 @@ html, body, gradio-app, .gradio-container, .gradio-container * {{ font-family: '
 .gradio-container code, .gradio-container pre, .gradio-container pre * {{ font-family: var(--font-mono), monospace !important; }}
 
 /* titre « Mon IA Locale » à la place du logo, dans la colonne des boutons ; lien partageable discret et sans boîte, en bas à gauche */
-.titre-logo {{ font-size: 42px; line-height: 1; letter-spacing: -0.02em; color: {COULEUR_TEXTE}; }}
+.titre-logo {{ font-size: 42px; line-height: 1.1; letter-spacing: -0.02em; color: {COULEUR_TEXTE}; }}
 .gradio-container .titre-logo, .gradio-container .titre-logo * {{ font-family: 'Inter', sans-serif !important; font-weight: 900 !important; }}
 .logo-bloc, .logo-bloc > * {{ background: transparent !important; border: none !important;
     box-shadow: none !important; padding: 0 !important; margin: 0 !important; min-height: 0 !important; }}
+.logo-bloc, .logo-bloc * {{ overflow: visible !important; }}   /* pas de barre de défilement à côté du titre */
 .lien-partage, .lien-partage > * {{ background: transparent !important; border: none !important;
     box-shadow: none !important; padding: 0 !important; min-height: 0 !important; }}
 .lien-partage, .lien-partage * {{ font-size: 11px !important; color: #9A9A9A !important; text-align: left; }}
@@ -1267,11 +1268,11 @@ with gr.Blocks(title="Mon IA Locale", theme=THEME, css=CSS) as demo:
                                           elem_classes="onglet-lateral")
                 onglet_sources = gr.Button("Sources", variant="secondary", elem_classes="onglet-lateral")
                 onglet_config = gr.Button("Configuration", variant="secondary", elem_classes="onglet-lateral")
-                gr.HTML("<p lang='fr'>Cet outil a été développé par Rafaël Fèvres, Altiné Gueye et Aylan Hadjam, "
+                gr.HTML("<p lang='fr'>Cet outil a été développé par Meriem Bouzouaid, Rafaël Fèvres, Altiné Gueye et Aylan Hadjam, "
                             "étudiants en L3 Design à l'université Bordeaux Montaigne dans le cadre d'un workshop "
                             "d'expérimentation des outils IA. L'idée est d'avoir à portée de main une IA locale qui "
-                            "n'utilise que des données qui nous sont transparentes (soit des fichiers texte txt, "
-                            "markdown md ou des archives zim) afin de permettre un accompagnement sur des logiciels "
+                            "n'utilise que des données qui nous sont transparentes (soit des fichiers texte, "
+                            "markdown ou des archives zim) afin de permettre un accompagnement sur des logiciels "
                             "de création.</p>", elem_classes="texte-credits")
             with gr.Column(scale=1, elem_classes="colonne-droite"):
                 with gr.Column(visible=False, elem_classes="page-contenu") as page_sources:
