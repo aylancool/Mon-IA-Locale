@@ -82,5 +82,4 @@ Développé par Rafaël Fèvres, Altiné Gueye et Aylan Hadjam, étudiants en L3
 ## Licences
 
 - **Documentation** : les documents sur lesquels s'appuie l'assistant (textes et archives ZIM) sont placés sous licence **Creative Commons**. Si vous réutilisez ou redistribuez ces contenus, respectez les conditions de la variante qui s'applique à chacun (attribution, partage dans les mêmes conditions, usage non commercial, etc.), indiquée par leur source.
-- **Code** : *à compléter* (par exemple MIT).
 - **Composants tiers** : les polices Poppins et Inter sont sous licence SIL OFL ; les modèles `llama3.1` et `nomic-embed-text` ont leurs propres licences (Llama 3.1 : licence Meta). Gradio, Ollama, libzim et numpy conservent leurs licences respectives.
